@@ -16,3 +16,16 @@ export async function GET() {
   );
 }
 ```
+
+```
+http://localhost:3000/api/server
+```
+
+```
+{
+  "message": "Success",
+  "data": {
+    "id": 1
+  }
+}
+```
