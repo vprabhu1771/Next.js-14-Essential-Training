@@ -20,6 +20,47 @@ npx prisma migrate dev --name init
 npx prisma generate
 ```
 
+`prisma\schema.prisma`
+```prisma
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+generator client {
+  // provider = "prisma-client"
+  // output   = "../app/generated/prisma"
+  // importFileExtension = "ts" // or "" depending on your bundler/tsconfig
+  provider = "prisma-client-js"
+  output = "../src/generated/prisma" // keep your current output path
+  importFileExtension = ""
+}
+
+generator nextAdmin {
+  provider = "next-admin-generator-prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+
+model User {
+  id    Int     @id @default(autoincrement())
+  email String  @unique
+  name  String?
+}
+
+model Brand {
+  id    Int     @id @default(autoincrement())
+  name String  @unique
+}
+
+model Category {
+  id    Int     @id @default(autoincrement())
+  name String  @unique
+}
+```
+
 `app\globals.css`
 
 ```css
