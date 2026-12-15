@@ -1,3 +1,12 @@
+`app\globals.css`
+
+```css
+@import "tailwindcss";
+
+@import "@premieroctet/next-admin/theme";
+@source "../node_modules/@premieroctet/next-admin/dist/**/*.{js,ts,jsx,tsx}";
+```
+
 `project_root/prisma.ts`
 
 ```ts
@@ -15,4 +24,10 @@ export const prisma = globalForPrisma.prisma ?? new PrismaClient({ adapter });
 if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = prisma;
 
 export default prisma;
+```
+
+
+# Restart Server
+```bash
+npm run dev
 ```
