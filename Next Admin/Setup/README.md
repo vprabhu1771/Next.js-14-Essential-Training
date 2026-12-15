@@ -4,7 +4,7 @@ npm install prisma@prev @types/pg --save-dev
 npm install @prisma/client@7 @prisma/adapter-pg pg dotenv
 ```
 
-# Install the PostgreSQL adapter
+## Install the PostgreSQL adapter
 ```
 npm install @prisma/adapter-pg pg
 ```
