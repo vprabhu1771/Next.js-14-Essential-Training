@@ -1,3 +1,25 @@
+#
+```
+npm install prisma@prev @types/pg --save-dev
+npm install @prisma/client@7 @prisma/adapter-pg pg dotenv
+```
+
+# Install the PostgreSQL adapter
+```
+npm install @prisma/adapter-pg pg
+```
+
+#
+```
+npx prisma
+
+npx prisma init
+
+npx prisma migrate dev --name init
+
+npx prisma generate
+```
+
 `app\globals.css`
 
 ```css
