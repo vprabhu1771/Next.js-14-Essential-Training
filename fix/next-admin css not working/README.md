@@ -31,3 +31,12 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 ```
+
+# OR
+
+```
+@import "tailwindcss";
+
+@import "@premieroctet/next-admin/theme";
+@source "../node_modules/@premieroctet/next-admin/dist/**/*.{js,ts,jsx,tsx}";
+```
