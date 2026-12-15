@@ -1,3 +1,8 @@
+`.env`
+```env
+DATABASE_URL="postgresql://postgres:root@localhost:5432/admin-demo?connect_timeout=10"
+```
+
 #
 ```
 npm install prisma@prev @types/pg --save-dev
