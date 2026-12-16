@@ -28,3 +28,22 @@ curl -kI http:/127.0.0.1:8443
 
 nginx -p /tmp/nginx-demo/ -c conf/nginx.conf -s stop
 ```
+
+#  Step by Step Guide to Installing and Configuring Nginx on Mac OS for Web Development 
+```
+https://www.youtube.com/watch?v=_YpQRklYiGs
+```
+
+```bash
+brew services start nginx
+brew services stop nginx
+brew services restart nginx
+
+/opt/homebrew/etc/nginx/nginx.conf
+
+cd /opt/homebrew/etc/nginx
+
+code nginx.conf
+
+
+```
